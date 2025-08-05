@@ -1,0 +1,31 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 nuxt dev --https --ssl-cert localhost.pem --ssl-key localhost-key.pem    ",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "latest",
+    "@nuxtjs/google-fonts": "^3.2.0",
+    "@nuxtjs/tailwindcss": "^6.8.0",
+    "@stefanobartoletti/nuxt-social-share": "^0.3.0",
+    "autoprefixer": "^10.4.15",
+    "nuxt": "^3.7.3",
+    "postcss": "^8.4.30"
+  },
+  "dependencies": {
+    "@nuxtjs/supabase": "^1.1.3",
+    "@storyblok/nuxt": "^5.6.13",
+    "generate-unique-id": "^2.0.3",
+    "nodemailer": "^6.9.7",
+    "nuxt-newsletter": "^0.2.0",
+    "supabase": "^1.110.1",
+    "v-lazy-image": "^2.1.1",
+    "validator": "^13.11.0"
+  }
+}
